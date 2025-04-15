@@ -1,4 +1,4 @@
-# Consumer Data Analysis And Visualization
+# Dash Analytics: Consumer Data Analysis And Visualization Project
 
 ## Team members
 
