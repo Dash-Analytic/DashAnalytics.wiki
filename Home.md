@@ -8,6 +8,16 @@
 * Md. Khairul Bashar Hasib-22234103102
 * Rakibul Hasan Rakib-22234103096
 
+## Meeting Dates
+
+| Date | Topic | 
+| ---- | ------ | 
+| Feb 10 | Initial Project initiation meeting | 
+| Feb 21 | Overall project discussion (frontend, backend, etc.) | 
+| March 22 | UI/UX and Data Analysis | 
+| April 10 | Lab Mid | 
+
+
 ## 1.1 Introduction
 Organizations need a comprehensive understanding of consumer behavior in today's competitive market to optimize their strategies and improve decision-making. This project leverages data science techniques and visualization tools to transform consumer data into actionable insights, enabling businesses to enhance customer relationships, personalize marketing efforts, and optimize operations.
 
